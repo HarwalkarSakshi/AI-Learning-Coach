@@ -1,0 +1,7 @@
+streamlit>=1.35
+sentence-transformers>=2.7
+scikit-learn>=1.4
+numpy
+pandas
+pypdf>=5.0
+reportlab>=4.0
